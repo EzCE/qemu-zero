@@ -21,6 +21,12 @@ https://github.com/TIny-Hacker/zgc4-flash-tools
 For more info, see `the project's topic on Cemetech
 <https://www.cemetech.net/forum/viewtopic.php?t=20939>`__.
 
+Screenshots
+===========
+
+.. image:: https://i.ibb.co/gFrJGBgC/qemu-gdb.png
+   :target: https://ibb.co/HpKq0kgQ
+
 ===========
 QEMU README
 ===========
